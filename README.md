@@ -224,7 +224,6 @@ pytest
 - [Matplotlib](https://matplotlib.org/)
 - [Seaborn](https://seaborn.pydata.org/)
 - [XGBoost](https://xgboost.readthedocs.io/en/stable/)
-- References:
 
 [1] H. Liu, F. Hussain, C. L. Tan, and M. Dash, “Discretization: An enabling technique,” Data mining and knowledge discovery, vol. 6, pp. 393–423, 2002. [Online]. Available: https://doi.org/10.1023/A:1016304305535
 
