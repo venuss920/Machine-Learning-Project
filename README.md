@@ -142,7 +142,7 @@ fps-ml-benchmark/
 Python 3.10 or newer is recommended.
 
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/fps-ml-benchmark.git
+git clone https://github.com/venuss920/fps-ml-benchmark.git
 cd fps-ml-benchmark
 
 python -m venv .venv
