@@ -1,4 +1,4 @@
-# Treating a Regression Problem as a Classification Problem to Boost Performance
+# Title: Treating a Regression Problem as a Classification Problem to Boost Performance
 
 A reproducible machine-learning project for predicting **Frames Per Second (FPS)** using regression models and evaluating a second approach in which the continuous FPS target is discretized into classes.
 
