@@ -110,6 +110,33 @@ The research converts the continuous target variable into discrete classes using
 
 The current implementation runs 3, 5, and 7 bins by default. The presentation also discusses larger bin counts (for example, 9 and above). The current code uses ordinal encoding (`encode="ordinal"`); one-hot and one-hot-dense encodings are mentioned in the presentation but are not implemented as selectable options in this version.
 
+
+## Project Structure
+
+```text
+fps-ml-benchmark/
+│
+├── src/
+│   └── fps_ml_benchmark/
+│       ├── __init__.py
+│       ├── cli.py             # Command-line interface
+│       ├── data.py            # Dataset loading and preprocessing
+│       ├── models.py          # Regression and classification models
+│       ├── plots.py           # Result visualization
+│       └── experiment.py      # Experiment execution and evaluation
+│
+├── tests/
+│   ├── test_data.py           # Dataset processing tests
+│   └── test_models.py         # Model functionality tests
+│
+├── .gitignore
+├── LICENSE
+├── README.md
+├── pyproject.toml             # Project configuration
+└── requirements.txt           # Python dependencies
+```
+
+
 ## Installation
 
 Python 3.10 or newer is recommended.
