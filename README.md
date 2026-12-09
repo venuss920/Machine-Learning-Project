@@ -16,7 +16,7 @@ The study evaluates three regression datasets. The main research dataset is the 
 
 | ID | Dataset | Source | Target variable |
 |---|---|---|---|
-| 1 | FPS hardware/game benchmark (ARFF) | [OpenML dataset 42737](https://www.openml.org/search?type=data&status=active&id=42737&sort=runs) | `FPS` (presentation describes a range of approximately 0–1000) |
+| 1 | FPS hardware/game benchmark (ARFF) | [OpenML dataset]([https://www.openml.org/search?type=data&status=active&id=42737&sort=runs](https://www.openml.org/search?type=data&id=44992&sort=runs&status=active)) | `FPS` (presentation describes a range of approximately 0–1000) |
 | 2 | California Housing | [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html) | Median house value (presentation describes approximately 0.15–5) |
 | 3 | Diabetes | [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_diabetes.html) | Disease progression one year after baseline (presentation describes target values of approximately 25–346) |
 
