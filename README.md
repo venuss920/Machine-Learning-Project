@@ -292,6 +292,3 @@ pytest
 
 [20] I. Muraina, O. Adesanya, and S. Abam, “Data analytics evaluation metrics essentials: Measuring model performance in classification and regression,” 08 2023.
 
-## License
-
-This project is distributed under the MIT License. Add the appropriate copyright holder details before publishing.
